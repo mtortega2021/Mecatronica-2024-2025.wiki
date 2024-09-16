@@ -1,5 +1,5 @@
 # Mi CV
-## Nombre: 
+## Nombre: María Teresa Ortega
 ## Estudios
 * Colegio Inmaculada Concepción
 * Universidad Rey Juan Carlos, Grado en Ingeniería Robótica de Software
