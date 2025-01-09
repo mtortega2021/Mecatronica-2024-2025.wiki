@@ -5,10 +5,10 @@ En esta sección exploramos las herramientas básicas de FreeCAD, centrándonos 
 ![Screenshot from 2025-01-03 18-18-59](https://github.com/user-attachments/assets/e7e1448d-2972-48d0-b53a-c691ed88aaa5)
 
 
-### **Actividades realizadas:**
+### **Herramientas utilizadas:**
 - **Unión de volúmenes:** Combinar múltiples formas básicas para formar un diseño único.
 - **Diferencia de volúmenes:** Sustraer una forma de otra para crear cavidades o cortes.
-
+### **Actividades realizadas:**
 **Pieza mecanico**  
 
 ![Screenshot from 2025-01-07 17-00-14](https://github.com/user-attachments/assets/ad115e22-17ab-4f96-b92c-2e1e8434974f)
@@ -39,7 +39,7 @@ El siguiente paso en FreeCAD consistió en aprender a utilizar el **módulo de c
 - **Restricciones geométricas:** Asegurar relaciones específicas entre elementos (perpendicularidad, paralelismo, etc.).
 - **Restricciones dimensionales:** Controlar el tamaño y la posición de las entidades del croquis.
 
-**Retos:**
+### **Actividades realizadas:**
 
 ![Screenshot from 2025-01-08 11-26-04](https://github.com/user-attachments/assets/e90bc741-530e-4464-ba6f-dbebd2f646e7)
 ![Screenshot from 2025-01-08 11-17-06](https://github.com/user-attachments/assets/4f6ea02f-7d6a-4349-bfeb-7d733d255eea)
@@ -58,7 +58,7 @@ Tras el diseño de los croquis y las piezas 3D, se generaron planos técnicos de
 - **Acotación:** Adición de medidas clave para la comprensión del diseño.
 - **Exportación a PDF:** Creación de documentos listos para impresión.
 
-**"Eva"**  
+### **Actividades realizadas:**
 Para la poner en practica todo el tema de los planos, decidí usar mi proyecto de la asignatura, así prácticaba y nos servia para la documentacion del proyecto final. Para este, lo que hice fue realizar planos independientes de cada una de las piezas, dado que son piezas un poco complejas y para luego poder replicarlas hacen falta muchas medidas, especificas de cada una de las piezas.
 A continuacion adjunto los planos realizados:
 
@@ -68,13 +68,16 @@ La última fase de aprendizaje se enfocó en el ensamblaje de múltiples piezas 
 ### **Herramientas utilizadas:**
 - **Alineación de piezas:** Garantizar que los componentes estén correctamente posicionados.
 - **Restricciones de movimiento:** Permitir o limitar la movilidad entre partes ensambladas.
+
+### **Actividades realizadas:**
 Para practicar el tema de ensamblajes realice el reto propuesto por le profesor de coger un mueble de ikea e intentar replicarlo. 
 Encontre una estantería sencilla que estaba formada por 6 cuadrados, algo sencillo.
-![Screenshot from 2025-01-08 15-18-32](https://github.com/user-attachments/assets/0b2ffec2-5a25-46eb-bb56-ebce0175c975)
 
 Y este fue el resultado.
-![Screenshot from 2025-01-08 15-09-17](https://github.com/user-attachments/assets/f4f441ad-1c67-4f06-8b3c-cc872dfdd03b)
+
 ![Screenshot from 2025-01-08 15-06-59](https://github.com/user-attachments/assets/5a00da38-a256-48b6-8deb-28762299bc1d)
+
+![Screenshot from 2025-01-08 15-09-17](https://github.com/user-attachments/assets/f4f441ad-1c67-4f06-8b3c-cc872dfdd03b)
 
 
 
