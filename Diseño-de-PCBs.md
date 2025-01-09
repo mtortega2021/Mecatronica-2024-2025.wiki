@@ -19,8 +19,8 @@ R=IV​
 
 Donde:
 
-    VV: Tensión de alimentación (por ejemplo, 5V en un Arduino UNO).
-    II: Corriente típica recomendada por el fabricante del LED (generalmente 20mA).
+- VV: Tensión de alimentación (por ejemplo, 5V en un Arduino UNO).
+- II: Corriente típica recomendada por el fabricante del LED (generalmente 20mA).
 
 Para un LED alimentado con 5V y una corriente de 20mA:
 R=50.02=250 Ω
