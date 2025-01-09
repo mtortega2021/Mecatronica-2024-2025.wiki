@@ -62,6 +62,12 @@ Tras el diseño de los croquis y las piezas 3D, se generaron planos técnicos de
 Para la poner en practica todo el tema de los planos, decidí usar mi proyecto de la asignatura, así prácticaba y nos servia para la documentacion del proyecto final. Para este, lo que hice fue realizar planos independientes de cada una de las piezas, dado que son piezas un poco complejas y para luego poder replicarlas hacen falta muchas medidas, especificas de cada una de las piezas.
 A continuacion adjunto los planos realizados:
 
+![Arm_plane](https://github.com/user-attachments/assets/5babbe8f-306b-4067-bf6a-f69bea0cf208)
+![base_plane](https://github.com/user-attachments/assets/d76957f5-9beb-4ce4-8954-c4e0aad95b86)
+![Body_plane_1](https://github.com/user-attachments/assets/c32d9c90-325d-48f5-91e1-6429e12f73ae)
+![Body_plane_2](https://github.com/user-attachments/assets/77ee8d54-16d8-4d10-b239-8276423ca450)
+![Head_plane](https://github.com/user-attachments/assets/1cee9634-7281-4271-ba17-28fea7c6191a)
+
 ## **Ensamblajes**
 La última fase de aprendizaje se enfocó en el ensamblaje de múltiples piezas para formar un sistema completo. Aquí se exploraron las herramientas necesarias para establecer relaciones entre diferentes componentes.
 
