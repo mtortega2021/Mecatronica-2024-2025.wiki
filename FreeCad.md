@@ -80,6 +80,10 @@ Y este fue el resultado.
 ![Screenshot from 2025-01-08 15-09-17](https://github.com/user-attachments/assets/f4f441ad-1c67-4f06-8b3c-cc872dfdd03b)
 
 
+## **Garras**
+![Screenshot from 2025-01-08 16-19-20](https://github.com/user-attachments/assets/5a0d1548-5252-43c4-b596-6375070f1a41)
+![Screenshot from 2025-01-08 16-46-11](https://github.com/user-attachments/assets/21b60f8e-f1cc-4142-8d3c-699a77f8be90)
+
 
 
 
